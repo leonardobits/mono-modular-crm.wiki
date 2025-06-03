@@ -8,4 +8,4 @@ Módulos do Sistema:
 - Módulo de Comunicação (Chat).
 - Módulo de Automatização do Atendimento.
 - Módulo de Campanhas.
-- Módulo de Gestão de Integrações e APIs.
+- Módulo de Configurações do Sistema.
