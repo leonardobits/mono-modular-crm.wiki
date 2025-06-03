@@ -67,3 +67,77 @@ Obs.: Um usuário só pode estar associado a um perfil por vez.
 **3.3** – A interface de login deve ser responsiva (acessível em desktop e dispositivos móveis).
 
 **3.4** – Deve ser utilizado validador do tipo CAPTCHA nas operações de cadastro de usuário e login.
+
+---
+
+## 4. Modelo de Dados
+
+### 4.1. Tabelas Principais
+
+#### 4.1.1. `usuarios`
+
+Armazena os dados dos usuários cadastrados no sistema.
+
+| Campo             | Tipo           | Restrições                          |
+|------------------|----------------|-------------------------------------|
+| id               | UUID           | PK, gerado automaticamente          |
+| nome             | VARCHAR(255)   | NOT NULL                            |
+| email            | VARCHAR(255)   | NOT NULL, UNIQUE                    |
+| senha_hash       | VARCHAR(255)   | NOT NULL                            |
+| ativo            | BOOLEAN        | NOT NULL, padrão: TRUE              |
+| perfil_id        | UUID           | FK → perfis(id), NOT NULL           |
+| ultimo_login     | TIMESTAMP      | NULL                                |
+| criado_em        | TIMESTAMP      | NOT NULL, default CURRENT_TIMESTAMP |
+| atualizado_em    | TIMESTAMP      | NOT NULL, default CURRENT_TIMESTAMP |
+
+---
+
+#### 4.1.2. `perfis`
+
+Define os perfis de acesso e permissões no sistema.
+
+| Campo         | Tipo         | Restrições                          |
+|---------------|--------------|-------------------------------------|
+| id            | UUID         | PK, gerado automaticamente          |
+| nome          | VARCHAR(50)  | NOT NULL, UNIQUE (ex: Administrador, Gerente, Usuário) |
+| descricao     | TEXT         | NULL                                |
+| criado_em     | TIMESTAMP    | NOT NULL, default CURRENT_TIMESTAMP |
+
+---
+
+#### 4.1.3. `tentativas_login`
+
+Registra tentativas de login com falha ou sucesso, para controle de segurança e auditoria.
+
+| Campo         | Tipo         | Restrições                          |
+|---------------|--------------|-------------------------------------|
+| id            | UUID         | PK, gerado automaticamente          |
+| usuario_id    | UUID         | FK → usuarios(id), NULL para e-mails inválidos |
+| email         | VARCHAR(255) | NOT NULL                            |
+| ip            | VARCHAR(45)  | NOT NULL                            |
+| sucesso       | BOOLEAN      | NOT NULL                            |
+| timestamp     | TIMESTAMP    | NOT NULL, default CURRENT_TIMESTAMP |
+
+---
+
+#### 4.1.4. `tokens_recuperacao`
+
+Gerencia tokens de recuperação de senha para envio por e-mail.
+
+| Campo           | Tipo         | Restrições                          |
+|------------------|--------------|-------------------------------------|
+| id              | UUID         | PK, gerado automaticamente          |
+| usuario_id      | UUID         | FK → usuarios(id), NOT NULL         |
+| token           | VARCHAR(255) | NOT NULL, UNIQUE                    |
+| criado_em       | TIMESTAMP    | NOT NULL, default CURRENT_TIMESTAMP |
+| expiracao       | TIMESTAMP    | NOT NULL                            |
+| usado           | BOOLEAN      | NOT NULL, padrão: FALSE             |
+
+---
+
+### 4.2. Relacionamentos
+
+- Um **usuário** pertence a **um único perfil** (`usuarios.perfil_id → perfis.id`).
+- Um **perfil** pode estar associado a **vários usuários**.
+- A tabela `tentativas_login` pode referenciar um `usuario_id` quando o e-mail é válido, ou deixar como `NULL` em caso de tentativas com e-mails inexistentes.
+- A tabela `tokens_recuperacao` registra tokens válidos para um único usuário, com controle de expiração e uso único.
