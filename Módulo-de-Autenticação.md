@@ -19,8 +19,9 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 ### 2.2 Autenticação
 
 **2.2.1** – O sistema deve permitir que usuários façam login com e-mail e senha.
+- O sistema deve verificar se o usuário está desativado. Se sim, ele não pode conseguir logar, mesmo que as credenciais estejam corretas.
 
-**2.2.2** – O sistema deve validar a senha utilizando criptografia segura (ex: bcrypt).
+**2.2.2** – O sistema deve validar a senha utilizando criptografia segura (ex: MD5).
 
 **2.2.3** – O sistema deve manter a sessão autenticada enquanto o usuário estiver ativo, com timeout configurável (ex: 30 minutos de inatividade).
 
@@ -34,7 +35,8 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 - **Administrador**: acesso total a todos os módulos e configurações.
 - **Gerente**: acesso ao Módulo de Comunicação (Chat), Módulo de Automatização do Atendimento (funções limitadas) e Módulo de Campanhas.
 - **Atendente**: acesso restrito ao Módulo de Comunicação (Chat).
-- **Obs.**: Um usuário só pode estar associado a um perfil por vez.
+
+Obs.: Um usuário só pode estar associado a um perfil por vez.
 
 **2.3.2** – O sistema deve permitir a criação de novos perfis com permissões personalizadas (configurável pelo administrador).
 
@@ -64,16 +66,4 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 
 **3.3** – A interface de login deve ser responsiva (acessível em desktop e dispositivos móveis).
 
----
-
-## 4. Regras de Negócio
-
-**4.1** – Um usuário desativado não pode acessar o sistema, mesmo que suas credenciais estejam corretas.
-
-**4.2** – Um usuário pode estar associado a apenas um perfil por vez.
-
-**4.3** – Após 5 tentativas de login com falha, o sistema deve bloquear temporariamente o usuário por 15 minutos.
-
-**4.4** – O e-mail cadastrado será utilizado como identificador único para login e comunicação do sistema com o usuário.
-
-
+**3.4** – Deve ser utilizado validador do tipo CAPTCHA nas operações de cadastro de usuário e login.
