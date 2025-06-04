@@ -31,15 +31,14 @@ Regras de Negócio:
 ### 2.2 Autenticação
 
 **2.2.1** – O sistema deve permitir que usuários façam login com e-mail e senha.
+
+Regras de negócio:
+- O sistema deve solicitar validação por CAPTCHA para impedir ações automatizadas.
 - O sistema deve verificar se o usuário está desativado. Se sim, ele não pode conseguir logar, mesmo que as credenciais estejam corretas.
-
-**2.2.2** – O sistema deve validar a senha utilizando criptografia segura (ex: MD5).
-
-**2.2.3** – O sistema deve manter a sessão autenticada enquanto o usuário estiver ativo, com timeout configurável (ex: 30 minutos de inatividade).
-
-**2.2.4** – O sistema deve permitir o logout do usuário a qualquer momento.
-
-**2.2.5** – O sistema deve registrar data e hora do último login com sucesso.
+- O sistema deve validar a senha utilizando criptografia segura (ex: MD5).
+- O sistema deve manter a sessão autenticada enquanto o usuário estiver ativo, com timeout configurável (ex: 30 minutos de inatividade).
+- O sistema deve permitir o logout do usuário a qualquer momento.
+- O sistema deve registrar data e hora do último login com sucesso.
 
 ### 2.3 Perfis e Controle de Acesso
 
