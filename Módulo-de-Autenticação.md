@@ -31,7 +31,7 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 
 ### 2.3 Perfis e Controle de Acesso
 
-**2.3.1** – O sistema deve oferecer pelo menos três níveis de perfil:
+**2.3.1** – O sistema deve oferecer três níveis de perfil:
 - **Administrador**: acesso total a todos os módulos e configurações.
 - **Gerente**: acesso ao Módulo de Comunicação (Chat), Módulo de Automatização do Atendimento (funções limitadas) e Módulo de Campanhas.
 - **Atendente**: acesso restrito ao Módulo de Comunicação (Chat).
