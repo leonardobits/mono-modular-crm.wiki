@@ -6,7 +6,7 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 
 ### 2.1 Cadastro e Gerenciamento de Usuários
 
-**2.1.1** – O sistema deve permitir o cadastro de novos usuários com as seguintes informações:
+#### **2.1.1** – O sistema deve permitir o cadastro de novos usuários com as seguintes informações:
 - Nome completo
 - E-mail (único)
 - Senha (com critérios de segurança)
@@ -21,7 +21,7 @@ Regras de negócio:
 - O sistema deve solicitar confirmação de senha antes do cadastramento.
 - O sistema deve utilizar CAPTCHA para impedir cadastramento automatizado.
 
-**2.1.2** – O sistema deve permitir a edição e desativação de usuários por administradores.
+#### 2.1.2 – O sistema deve permitir a edição e desativação de usuários por administradores.
 
 ### 2.2 Autenticação
 
