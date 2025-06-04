@@ -16,9 +16,12 @@ O cadastro de usuário poderá ocorrer de duas formas principais:
 1. _Primeiro usuário da conta (criado como administrador)_: Esse cadastramento é realizado por meio de uma tela não autenticada disponível via web para novos usuários.
 2. _Usuários secundários_: Novos usuários podem ser criados pelo administrador da conta em uma área autenticada.
 
-**2.1.2** – O sistema deve permitir a edição e desativação de usuários por administradores.
+Regras de negócio:
+- O sistema deve impedir o cadastro de usuários com e-mail já existente.
+- O sistema deve solicitar confirmação de senha antes do cadastramento.
+- O sistema deve utilizar CAPTCHA para impedir cadastramento automatizado.
 
-**2.1.3** – O sistema deve impedir o cadastro de usuários com e-mail já existente.
+**2.1.2** – O sistema deve permitir a edição e desativação de usuários por administradores.
 
 ### 2.2 Autenticação
 
