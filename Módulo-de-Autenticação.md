@@ -12,6 +12,10 @@ Módulo utilizado para validar o acesso dos usuários do sistema. Esse módulo �
 - Senha (com critérios de segurança)
 - Perfil de acesso (ver 2.3.1)
 
+O cadastro de usuário poderá ocorrer de duas formas principais:
+1. _Primeiro usuário da conta (criado como administrador)_: Esse cadastramento é realizado por meio de uma tela não autenticada disponível via web para novos usuários.
+2. _Usuários secundários_: Novos usuários podem ser criados pelo administrador da conta em uma área autenticada.
+
 **2.1.2** – O sistema deve permitir a edição e desativação de usuários por administradores.
 
 **2.1.3** – O sistema deve impedir o cadastro de usuários com e-mail já existente.
@@ -105,22 +109,7 @@ Define os perfis de acesso e permissões no sistema.
 
 ---
 
-#### 4.1.3. `tentativas_login`
-
-Registra tentativas de login com falha ou sucesso, para controle de segurança e auditoria.
-
-| Campo         | Tipo         | Restrições                          |
-|---------------|--------------|-------------------------------------|
-| id            | UUID         | PK, gerado automaticamente          |
-| usuario_id    | UUID         | FK → usuarios(id), NULL para e-mails inválidos |
-| email         | VARCHAR(255) | NOT NULL                            |
-| ip            | VARCHAR(45)  | NOT NULL                            |
-| sucesso       | BOOLEAN      | NOT NULL                            |
-| timestamp     | TIMESTAMP    | NOT NULL, default CURRENT_TIMESTAMP |
-
----
-
-#### 4.1.4. `tokens_recuperacao`
+#### 4.1.3. `tokens_recuperacao`
 
 Gerencia tokens de recuperação de senha para envio por e-mail.
 
