@@ -23,6 +23,11 @@ Regras de negócio:
 
 #### 2.1.2 – O sistema deve permitir a edição e desativação de usuários por administradores.
 
+Regras de Negócio:
+- O sistema deve listar todos os usuários cadastrados, com opção de desativação (exclusão lógica) e edição.
+- Um usuário desabilitado deve ser apenas excluído logicamente, isto é, permanecendo no banco de dados, mas considerado desativado.
+- O sistema deve ter um local que permita a visualização dos usuários desativados, com a possibilidade de reabilitação.
+
 ### 2.2 Autenticação
 
 **2.2.1** – O sistema deve permitir que usuários façam login com e-mail e senha.
