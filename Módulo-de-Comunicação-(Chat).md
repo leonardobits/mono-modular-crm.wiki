@@ -16,6 +16,10 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 1.6. Sincronizar status das mensagens (lida, entregue) conforme atualização no WhatsApp.
 
+1.7. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
+
+1.8. Ordenar as conversas por ordem da última mensagem recebida, com as mais recentes primeiro.
+
 ***
 
 
@@ -42,10 +46,6 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 3.4. Encerrar uma conversa, com opção de adicionar uma observação final.
 
 3.5. Reabrir uma conversa encerrada manualmente.
-
-3.6. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
-
-3.7. Ordenar as conversas por ordem da última mensagem recebida, com as mais recentes primeiro.
 
 3.8. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
 
