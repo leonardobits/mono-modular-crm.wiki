@@ -7,18 +7,18 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
    1.4. Marcar visualmente conversas novas ou não lidas.  
    1.5. Indicar em tempo real quando o cliente está digitando.  
 
-**2. Gestão de Conversas**   
-   2.1. Permitir que o atendente assuma (atribuir-se) uma conversa ainda não atendida.  
-   2.2. Permitir que um atendente transfira uma conversa para outro atendente.  
-   2.3. Permitir que gerentes e administradores redistribuam conversas entre atendentes.  
-   2.4. Encerrar uma conversa, com opção de adicionar uma observação final.  
-   2.5. Reabrir uma conversa encerrada manualmente.  
+**2. Envio de Mensagens**   
+   2.1. Enviar mensagens de texto para o cliente através da interface do chat.  
+   2.2. Enviar emojis, imagens, vídeos, documentos e áudios.  
+   2.3. Suportar mensagens rápidas (atalhos pré-definidos pelo gerente ou administrador).  
+   2.4. Mostrar indicadores de status de envio: enviada, entregue, lida.  
 
-**3. Envio de Mensagens**   
-   3.1. Enviar mensagens de texto para o cliente através da interface do chat.  
-   3.2. Enviar emojis, imagens, vídeos, documentos e áudios.  
-   3.3. Suportar mensagens rápidas (atalhos pré-definidos pelo gerente ou administrador).  
-   3.4. Mostrar indicadores de status de envio: enviada, entregue, lida.  
+**3. Gestão dos Atendimentos**   
+   3.1. Permitir que o atendente assuma (atribuir-se) uma conversa ainda não atendida.  
+   3.2. Permitir que um atendente transfira uma conversa para outro atendente.  
+   3.3. Permitir que gerentes e administradores redistribuam conversas entre atendentes.  
+   3.4. Encerrar uma conversa, com opção de adicionar uma observação final.  
+   3.5. Reabrir uma conversa encerrada manualmente. 
 
 **4. Busca e Filtros**   
    4.1. Buscar conversas por nome do cliente, número de telefone ou palavra-chave.  
