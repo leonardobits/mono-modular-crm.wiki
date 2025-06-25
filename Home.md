@@ -4,8 +4,7 @@ Um sistema de gestão de clientes (CRM) desenvolvido com o propósito de auxilia
 
 Módulos do Sistema:
 - [Módulo de Autenticação](https://github.com/leonardobits/mono-modular-crm/wiki/M%C3%B3dulo-de-Autentica%C3%A7%C3%A3o).
-- Módulo de Gestão de Usuários.
-- Módulo de Comunicação (Chat).
+- [Módulo de Comunicação (Chat)](https://github.com/leonardobits/mono-modular-crm/wiki/M%C3%B3dulo-de-Comunica%C3%A7%C3%A3o-(Chat)).
 - Módulo de Automatização do Atendimento.
 - Módulo de Campanhas.
 - Módulo de Configurações do Sistema.
