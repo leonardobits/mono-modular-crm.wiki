@@ -2,7 +2,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**1. Recepção e Organização de Mensagens**
+### 1. Recepção e Organização de Mensagens
 
 1.1. Receber mensagens do WhatsApp em tempo real e exibi-las na interface do chat.
 
@@ -23,7 +23,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 ***
 
 
-**2. Envio de Mensagens**
+### 2. Envio de Mensagens
 
 2.1. Enviar mensagens de texto para o cliente através da interface do chat.
 
@@ -35,7 +35,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**3. Gestão das Conversas**
+### 3. Gestão das Conversas
 
 3.1. Permitir que o atendente assuma (atribuir-se) uma conversa ainda não atendida.
 
@@ -55,7 +55,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**4. Busca e Filtros**
+### 4. Busca e Filtros
 
 4.1. Buscar conversas por nome do cliente, número de telefone ou palavra-chave.
 
@@ -65,7 +65,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**5. Anotações e Tags**
+### 5. Anotações e Tags
 
 5.1. Adicionar anotações internas visíveis apenas aos usuários do sistema.
 
@@ -73,7 +73,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**6. Informações do Cliente**
+### 6. Informações do Cliente
 
 6.1. Permitir vinculação e desvinculação de conversas ao perfil do cliente.
 
@@ -81,7 +81,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**7. Controle de Tempo e Monitoramento**
+### 7. Controle de Tempo e Monitoramento
 
 7.1. Exibir o tempo de espera do cliente desde a última mensagem.
 
