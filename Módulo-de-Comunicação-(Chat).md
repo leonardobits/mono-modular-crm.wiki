@@ -8,7 +8,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 1.2. Exibir histórico completo de conversas com cada cliente, mesmo que iniciado antes da integração.
 
-1.3. Identificar e agrupar mensagens por número de telefone ou ID do cliente.
+1.3. Identificar e agrupar mensagens por número de telefone.
 
 1.4. Marcar visualmente conversas novas ou não lidas.
 
@@ -57,15 +57,15 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 5.1. Adicionar anotações internas visíveis apenas aos usuários do sistema.
 
-5.2. Aplicar tags (etiquetas) personalizáveis à conversa para organização.
+5.2. Aplicar tags (etiquetas) personalizáveis à conversa para fins de organização.
 
 ***
 
 **6. Informações do Cliente**
 
-6.1. Exibir dados básicos do cliente ao lado da conversa (nome, telefone, e-mail, cidade, etc.).
+6.1. Permitir vinculação e desvinculação de conversas ao perfil do cliente.
 
-6.2. Permitir edição dessas informações por atendentes e gerentes.
+6.2. Apresentar na conversa um link de acesso ao perfil do cliente vinculado.
 
 ***
 
