@@ -14,6 +14,8 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 1.5. Indicar em tempo real quando o cliente está digitando.
 
+1.6. Sincronizar status das mensagens (lida, entregue) conforme atualização no WhatsApp.
+
 ***
 
 
@@ -40,6 +42,14 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 3.4. Encerrar uma conversa, com opção de adicionar uma observação final.
 
 3.5. Reabrir uma conversa encerrada manualmente.
+
+3.6. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
+
+3.7. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
+
+3.8. Permitir que gerentes vejam todas as conversas de sua equipe.
+
+3.9. Permitir que administradores vejam todas as conversas do sistema.
 
 ***
 
@@ -74,22 +84,3 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 7.1. Exibir o tempo de espera do cliente desde a última mensagem.
 
 7.2. Notificar quando uma conversa ficar sem resposta por mais de X minutos (valor configurável).
-
-***
-
-**8. Sincronização e Atualização**
-
-8.1. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
-
-8.2. Sincronizar status das mensagens (lida, entregue) conforme atualização no WhatsApp.
-
-***
-
-**9. Permissões e Restrições**
-
-9.1. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
-
-9.2. Permitir que gerentes vejam todas as conversas de sua equipe.
-
-9.3. Permitir que administradores vejam todas as conversas do sistema.
-
