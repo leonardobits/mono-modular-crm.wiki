@@ -6,7 +6,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 1.1. Receber mensagens do WhatsApp em tempo real e exibi-las na interface do chat.
 
-1.2. Exibir histórico completo de conversas com cada cliente, mesmo que iniciado antes da integração.
+1.2. Exibir histórico completo de conversas com cada número de telefone, mesmo que iniciado antes da integração.
 
 1.3. Identificar e agrupar mensagens por número de telefone.
 
