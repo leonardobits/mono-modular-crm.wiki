@@ -45,7 +45,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 3.6. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
 
-3.7. Ordenar as conversas por ordem da última mensagem recebida, de modo decrescente.
+3.7. Ordenar as conversas por ordem da última mensagem recebida, com as mais recentes primeiro.
 
 3.8. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
 
