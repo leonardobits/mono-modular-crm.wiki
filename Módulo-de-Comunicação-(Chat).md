@@ -31,7 +31,7 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 ***
 
-**3. Gestão dos Atendimentos**
+**3. Gestão das Conversas**
 
 3.1. Permitir que o atendente assuma (atribuir-se) uma conversa ainda não atendida.
 
@@ -45,11 +45,13 @@ Para a gestão das conversas de WhatsApp no sistema, as seguintes funcionalidade
 
 3.6. Atualizar automaticamente a lista de conversas em tempo real (sem precisar atualizar a página).
 
-3.7. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
+3.7. Ordenar as conversas por ordem da última mensagem recebida, de modo decrescente.
 
-3.8. Permitir que gerentes vejam todas as conversas de sua equipe.
+3.8. Restringir atendentes a visualizarem apenas as conversas atribuídas a eles ou disponíveis para atendimento.
 
-3.9. Permitir que administradores vejam todas as conversas do sistema.
+3.9. Permitir que gerentes vejam todas as conversas de sua equipe.
+
+3.10. Permitir que administradores vejam todas as conversas do sistema.
 
 ***
 
